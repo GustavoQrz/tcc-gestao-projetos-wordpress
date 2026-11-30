@@ -2,7 +2,7 @@
 
 Repositório de materiais do Trabalho de Conclusão de Curso sobre a aplicação de práticas de gestão de projetos ao desenvolvimento com WordPress, no IFBA, Campus Vitória da Conquista.
 
-O produto técnico principal é o [site do guia](https://gustavoqrz.free.je), implementado em WordPress. O site apresenta o conteúdo para consulta e seu desenvolvimento demonstra a aplicação das práticas descritas no guia. A [edição em documento](documentos/guia-gestao-projetos-wordpress.pdf) reúne o mesmo conteúdo técnico. O [artigo](documentos/tcc-ii-wordpress.pdf) apresenta a pesquisa, o método e a análise dos resultados.
+O produto técnico principal é o [endereço provisório do site do guia](https://gustavoqrz.free.je), implementado em WordPress. A edição web é destinada à consulta, e sua construção demonstra a aplicação das práticas descritas no guia. A [edição em documento](documentos/guia-gestao-projetos-wordpress.pdf) reúne o mesmo conteúdo técnico. O [artigo](documentos/tcc-ii-wordpress.pdf) apresenta a pesquisa, o método e a análise dos resultados.
 
 | Pasta | Material |
 | --- | --- |
