@@ -2,11 +2,11 @@
 
 Repositório de materiais do Trabalho de Conclusão de Curso sobre a aplicação de práticas de gestão de projetos ao desenvolvimento com WordPress, no IFBA, Campus Vitória da Conquista.
 
-O guia documenta a especificação proposta pelo estudo. A demonstração prevê que uma IA, no papel de desenvolvedora, aplique o guia a um briefing e produza um site e registros de gestão que possam ser conferidos.
+O produto técnico principal é o [site do guia](https://gustavoqrz.free.je), implementado em WordPress. O site apresenta o conteúdo para consulta e seu desenvolvimento demonstra a aplicação das práticas descritas no guia. A [edição em documento](documentos/guia-gestao-projetos-wordpress.pdf) reúne o mesmo conteúdo técnico. O [artigo](documentos/tcc-ii-wordpress.pdf) apresenta a pesquisa, o método e a análise dos resultados.
 
 | Pasta | Material |
 | --- | --- |
-| [documentos](documentos/) | Versões do artigo e do guia técnico. |
+| [documentos](documentos/) | Artigo do TCC II e guia técnico em PDF e Word. |
 | [sites](sites/) | Arquivos do site do guia e dos sites de exemplo. |
 | [execucoes](execucoes/) | Briefings, versões utilizadas, prompts, respostas, decisões e registros das operações. |
 | [evidencias](evidencias/) | Capturas e relatórios de testes, acessibilidade, Lighthouse e SEO. |
