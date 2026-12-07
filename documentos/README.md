@@ -1,8 +1,8 @@
-# Documentos
+# Documentos atuais
 
-| Material | PDF | Word |
-| --- | --- | --- |
-| Artigo do TCC II | [Ler PDF](tcc-ii-wordpress.pdf) | [Baixar Word](tcc-ii-wordpress.docx) |
-| Guia de gestão de projetos para WordPress | [Ler PDF](guia-gestao-projetos-wordpress.pdf) | [Baixar Word](guia-gestao-projetos-wordpress.docx) |
+- [Artigo do TCC II](https://docs.google.com/document/d/1nsC4XqraqIL1ehtD3T7DWYnIh4_6ys-FHeogdqIZ6HI/edit)
+- [Guia técnico em documento](https://docs.google.com/document/d/1BArHGc-73FQ0wBNAtbvC8oHD3oIA4Bbqc8uCu6rcOj8/edit)
+- [Registro de desenvolvimento, matriz e capturas](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit)
+- [Edição web do guia](https://gustavoqrz.free.je/)
 
-O [endereço provisório do site do guia](https://gustavoqrz.free.je) é a edição web e também demonstra a aplicação das práticas no próprio desenvolvimento do site. Os registros de desenvolvimento, execução e testes são associados à edição do guia e ao identificador da execução.
+Os links acima apontam para as versões de trabalho atualizadas. Arquivos exportados anteriormente devem ser identificados por sua própria versão.
