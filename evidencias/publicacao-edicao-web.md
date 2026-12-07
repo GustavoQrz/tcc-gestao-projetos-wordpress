@@ -16,6 +16,8 @@ A edição web foi publicada em [Guia de gestão de projetos para WordPress](htt
 | Conteúdo renderizado | O endereço publicado mostrou o título, as sete etapas, os modelos de registro e a seção de materiais de apoio. |
 | Navegação interna | O link da etapa de qualidade alterou o endereço para o fragmento `#qualidade`, cuja seção estava presente na página. |
 | Links complementares | A página renderizada exibiu links para a edição em documento e para o repositório. A disponibilidade desses destinos para visitantes não foi avaliada nesta verificação. |
+| Estrutura e navegação | Um título principal e sete destinos de navegação identificados. Um avanço por Tab entre as etapas 5 e 6 moveu o foco para o próximo link, com contorno sólido. |
+| Metadados | Idioma `pt-BR`, URL canônica igual ao endereço publicado e diretiva `max-image-preview:large`, sem `noindex` na meta tag observada. O título ainda inclui a marca padrão `My Blog`. |
 
 ## Limites
 
