@@ -1,4 +1,6 @@
-# Registro de desenvolvimento e validação do site-guia WordPress
+# Registro de desenvolvimento e validação do site-guia WordPress 
+
+> Registro histórico das primeiras rodadas. Para o fechamento da edição integral, consulte a [matriz final](../resultados/matriz-site-guia.md) e o [registro consolidado no Drive](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit).
 TCC II · Documento suplementar · Registro da edição web
 Produto: https://gustavoqrz.free.je/guia-de-gestao-de-projetos-para-wordpress/
 Edição em documento: https://docs.google.com/document/d/1BArHGc-73FQ0wBNAtbvC8oHD3oIA4Bbqc8uCu6rcOj8/edit
