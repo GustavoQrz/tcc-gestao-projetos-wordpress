@@ -16,3 +16,9 @@ URL da instalação avaliada: https://gustavoqrz.free.je/.
 3. Confira os destinos do menu, a visibilidade de foco, a publicação e os metadados. Audite a URL pública com os dois perfis do Lighthouse.
 
 Consulte o [registro técnico](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit) e a [matriz](../../resultados/matriz-site-guia.md). Este inventário descreve a configuração observada. O arquivo HTML foi obtido do editor da página publicada. Ele contém o bloco e seus estilos. Arquivos de servidor e dados da hospedagem não compõem este pacote.
+
+## Edição web integral
+
+A edição em documento 0.15 é a fonte do conteúdo técnico. O HTML contém as 55 seções e subseções, 33 tabelas, 16 quadros em destaque e 19 ocorrências de imagens. Os 16 arquivos únicos da pasta `imagens/` incluem as figuras, capturas, gráficos e o QR code. Em outra hospedagem, publique esses arquivos e ajuste o prefixo das URLs de imagem se necessário.
+
+Conferência de publicação: todas as imagens carregaram e todos os atalhos internos do guia tiveram destino. [Relatório Lighthouse da edição integral](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=mobile), de 7 de dezembro de 2026.
