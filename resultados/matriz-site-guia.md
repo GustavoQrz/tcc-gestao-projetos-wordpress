@@ -23,3 +23,7 @@ Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição 
 [LH-03 — Edição integral, perfil celular](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=mobile) · [Perfil computador](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=desktop)
 
 A consolidação é retrospectiva. O catálogo é exemplo didático. Migração e restauração não integram a demonstração.
+
+## Reteste complementar de WEB-T03
+
+Reteste complementar em 7 de dezembro de 2026. Na página pública, com viewport de 390 px, Enter expandiu o primeiro grupo do sumário com foco visível e contorno sólido. Enter no link interno abriu o destino «Como usar este guia». A largura útil e a largura do documento foram de 375 px, sem transbordamento horizontal global na condição observada. O reteste amplia a amostra de WEB-T03. O percurso completo por teclado permanece fora da cobertura registrada.
