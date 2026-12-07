@@ -1,6 +1,6 @@
 # Matriz de rastreabilidade e aceite — site-guia WordPress
 
-Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição web integral de 7 de dezembro de 2026. Resultado final: 7 atendidos e 4 parciais. As classificações parciais delimitam as evidências da demonstração.
+Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição web integral de 7 de dezembro de 2026. Resultado final: 8 atendidos e 3 parciais. As classificações parciais delimitam as evidências da demonstração.
 
 | ID | Critério | Classificação | Resultado observado | Evidência |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição 
 | WEB-G04 | Rastrear decisões de projeto e mudanças | Atendido | Registro da arquitetura de página única, HTML/CSS, navegação lateral e revisão da página inicial. | Registro, §§ 4 e 8, CAP-03 |
 | WEB-G05 | Documentar verificação de qualidade | Parcial | Lighthouse e verificação pontual documentados. A cobertura manual foi pontual. O teste interno de cache retornou 403, sem comprovação de entrega em cache. | LH-03, CAP-05, Registro, §§ 8–9 |
 | WEB-G06 | Verificar publicação online | Atendido | Página inicial publicada com identidade própria, etapas e links para os materiais. | CAP-01, CAP-04 |
-| WEB-G07 | Registrar entrega e limites operacionais | Parcial | Entrega e limites documentados. A conferência usou a sessão administrativa disponível. | Registro, §§ 7–9 |
+| WEB-G07 | Registrar entrega e limites operacionais | Atendido | A função Editor foi validada em sessão separada pelo salvamento de um rascunho. | Registro, § 9, rascunho nº 12 |
 
 [Registro de desenvolvimento e capturas CAP-01 a CAP-05](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit)
 
@@ -29,3 +29,5 @@ A consolidação é retrospectiva. O catálogo é exemplo didático. Migração 
 Reteste complementar em 7 de dezembro de 2026. Na página pública, com viewport de 390 px, Enter expandiu o primeiro grupo do sumário com foco visível e contorno sólido. Enter no link interno abriu o destino «Como usar este guia». A largura útil e a largura do documento foram de 375 px, sem transbordamento horizontal global na condição observada. O reteste amplia a amostra de WEB-T03. O percurso completo por teclado permanece fora da cobertura registrada.
 
 Reteste de WEB-G05 em 7 de dezembro de 2026. No painel administrativo, o teste interno do WP Super Cache retornou HTTP 403 nas duas solicitações à página inicial. A entrega em cache continuou sem comprovação por esse teste.
+
+Em 7 de dezembro de 2026, uma conta temporária com função Editor autenticou-se em sessão privada e salvou o rascunho de teste nº 12. O item foi confirmado na lista de rascunhos recentes. A conta retornou à função Assinante após o teste. O conteúdo permaneceu sem publicação.
