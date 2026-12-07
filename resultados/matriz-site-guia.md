@@ -1,12 +1,12 @@
 # Matriz de rastreabilidade e aceite — site-guia WordPress
 
-Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição web integral de 7 de dezembro de 2026. Resultado final: 9 atendidos e 2 parciais. As classificações parciais delimitam as evidências da demonstração.
+Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição web integral de 7 de dezembro de 2026. Resultado final: 10 atendidos e 1 parcial. As classificações parciais delimitam as evidências da demonstração.
 
 | ID | Critério | Classificação | Resultado observado | Evidência |
 | --- | --- | --- | --- | --- |
 | WEB-T01 | Publicar o guia com sete etapas | Atendido | Página inicial online e página marcada como principal no painel. | CAP-01, CAP-04 |
 | WEB-T02 | Navegar pelos atalhos do guia | Atendido | Os oito atalhos iniciais apontaram para as seções previstas. Na edição integral, foram conferidos todos os destinos do novo sumário. | CAP-04, CAP-05 |
-| WEB-T03 | Verificar teclado, foco e largura estreita | Parcial | Enter abriu o FAQ e o foco no elemento summary mostrou contorno sólido. O relatório LH-03 documenta a visualização em celular. A cobertura manual se restringiu ao percurso de teclado observado. | CAP-05 |
+| WEB-T03 | Verificar teclado, foco e largura estreita | Atendido | Link de salto, sumário, continuidade no conteúdo e FAQ aprovados em 1200 e 390 px. | CAP-05, reteste descrito abaixo |
 | WEB-T04 | Conferir metadados e Lighthouse | Atendido | HTML com pt-BR, metadescrição e URL canônica da raiz. Na edição integral, o LH-03 registrou quatro notas 100 em celular e computador. | LH-03, inspeção do HTML |
 | WEB-G01 | Identificar requisitos e critérios | Atendido | Requisitos WEB-01 a WEB-05 e escopo no registro. A matriz consolidada foi preparada após a implementação. | Registro, §§ 1–2 |
 | WEB-G02 | Registrar responsáveis, marcos e dependências | Parcial | Responsabilidades e sequência de quatro marcos registradas. A precisão do cronograma se restringe à ordem dos marcos registrados. | Registro, § 3 |
@@ -35,3 +35,7 @@ Em 7 de dezembro de 2026, uma conta temporária com função Editor autenticou-s
 ## Verificação manual do cache
 
 Em janela privada, sem login, o HTML da raiz HTTPS foi inspecionado após dois recarregamentos forçados. Nas duas respostas foram observados o marcador «super cache» e a mesma marca de geração do WP Super Cache, 2026-12-07 16:42:32. O teste manual confirmou a entrega da página inicial em cache na condição observada. O teste interno retornou HTTP 403.
+
+## Verificação do percurso de teclado em duas larguras
+
+Reteste na página publicada em 7 de dezembro de 2026, em navegador Chromium, com larguras de 1200 e 390 px. Em ambas, após o link de salto, Tab chegou ao primeiro link do guia. Enter expandiu o grupo do sumário e ativou o atalho para «Como usar este guia». Após a mudança de âncora, Tab continuou na Tabela 1, avançou ao link do documento e Shift+Tab retornou à tabela. No FAQ, Espaço abriu a pergunta e Tab e Shift+Tab permitiram avançar e voltar. Os controles percorridos apresentaram foco visível e não houve rolagem horizontal global. Resultado: atendido no percurso testado.
