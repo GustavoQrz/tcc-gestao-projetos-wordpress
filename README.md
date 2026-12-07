@@ -10,7 +10,7 @@ Edição de referência: guia 0.15 e edição web integral publicada em 7 de dez
 | --- | --- |
 | Site-guia na instalação avaliada | [Abrir a página inicial](https://gustavoqrz.free.je/) |
 | Artigo do TCC II | [Versão no Google Docs](https://docs.google.com/document/d/1nsC4XqraqIL1ehtD3T7DWYnIh4_6ys-FHeogdqIZ6HI/edit) |
-| Guia técnico | [Versão no Google Docs](https://docs.google.com/document/d/1BArHGc-73FQ0wBNAtbvC8oHD3oIA4Bbqc8uCu6rcOj8/edit) |
+| Guia técnico | [Edição em PDF](documentos/guia-gestao-projetos-wordpress.pdf) · [Versão no Google Docs](https://docs.google.com/document/d/1BArHGc-73FQ0wBNAtbvC8oHD3oIA4Bbqc8uCu6rcOj8/edit) |
 | Registro de desenvolvimento e capturas | [Registro no Google Docs](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit) |
 | Matriz de rastreabilidade e aceite | [Resultado final dos 11 critérios](resultados/matriz-site-guia.md) |
 | Registro das primeiras rodadas e roteiro de prompts | [Registro técnico no GitHub](evidencias/registro-desenvolvimento-site-guia.md) |
