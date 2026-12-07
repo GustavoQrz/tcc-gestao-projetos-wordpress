@@ -4,7 +4,7 @@ Trabalho de Conclusão de Curso de Sistemas de Informação do IFBA, Campus Vit�
 
 ## Entregas atuais
 
-Edição de referência: guia 0.15 e edição web integral publicada em 7 de dezembro de 2026. A avaliação foi encerrada com sete critérios atendidos e quatro parciais. As limitações observadas constam da matriz e do registro de desenvolvimento.
+Edição de referência: guia 0.15 e edição web integral publicada em 7 de dezembro de 2026. A avaliação foi encerrada com oito critérios atendidos e três parciais. As limitações observadas constam da matriz e do registro de desenvolvimento.
 
 | Material | Acesso |
 | --- | --- |
@@ -113,7 +113,7 @@ A matriz final foi consolidada retrospectivamente com os requisitos e as evidên
 </details>
 
 <details>
-<summary>13. Como interpretar sete critérios atendidos e quatro parciais?</summary>
+<summary>13. Como interpretar oito critérios atendidos e três parciais?</summary>
 
 O resultado sustenta a entrega da edição web integral e a viabilidade da aplicação no caso observado. A classificação parcial registra limites concretos, como a precisão do cronograma, a cobertura dos testes manuais e a verificação de cache. [Matriz de avaliação](resultados/matriz-site-guia.md)
 
