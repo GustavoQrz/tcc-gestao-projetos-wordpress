@@ -27,3 +27,5 @@ A consolidação é retrospectiva. O catálogo é exemplo didático. Migração 
 ## Reteste complementar de WEB-T03
 
 Reteste complementar em 7 de dezembro de 2026. Na página pública, com viewport de 390 px, Enter expandiu o primeiro grupo do sumário com foco visível e contorno sólido. Enter no link interno abriu o destino «Como usar este guia». A largura útil e a largura do documento foram de 375 px, sem transbordamento horizontal global na condição observada. O reteste amplia a amostra de WEB-T03. O percurso completo por teclado permanece fora da cobertura registrada.
+
+Reteste de WEB-G05 em 7 de dezembro de 2026. No painel administrativo, o teste interno do WP Super Cache retornou HTTP 403 nas duas solicitações à página inicial. A entrega em cache continuou sem comprovação por esse teste.
