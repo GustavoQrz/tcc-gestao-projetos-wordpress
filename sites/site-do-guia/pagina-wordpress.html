@@ -138,8 +138,7 @@
 </td></tr></table></div>
 <p>Aceite de exemplo. Ao trocar o nome público de uma área, os cursos continuam associados ao termo correto. Um curso sem duração definida aparece com o comportamento combinado. O editor consegue localizar e alterar o item sem recorrer ao desenvolvedor. Registre as três verificações no cartão do requisito.</p>
 <p><em>Fundamentação. PMI § 2.2 • WordPress register_post_type() • Plugin Handbook, Post Types e Taxonomies</em></p>
-<div class="gu-callout"></div>
-<p><em>Exemplo didático. Relacione o campo e a taxonomia preenchidos no editor de um curso com o título e a área exibidos na página pública.</em></p>
+<figure><img src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/catalogo-curso.png" alt="Exemplo simulado de curso: título, campo de carga horária e taxonomia de área no editor e na página pública." width="1200" height="460" loading="lazy"><figcaption>Exemplo didático. Relacione o campo e a taxonomia preenchidos no editor de um curso com o título e a área exibidos na página pública.</figcaption></figure>
 <h3 id="requisitos-rastreaveis-e-criterios-verificaveis">Requisitos rastreáveis e critérios verificáveis</h3>
 <p>Separe o que o usuário precisa fazer, as condições de qualidade e as restrições do projeto. Em um catálogo fictício de cursos, cadastrar um item é uma função, navegar por teclado é uma condição de qualidade e manter a hospedagem contratada é uma restrição. Se escolher um tipo de conteúdo personalizado, registre por que ele atende ao requisito.</p>
 <div class="tcc-table-wrap" tabindex="0" role="region" aria-label="Tabela 10"><table class="tcc-table"><tr><th scope="col"><p><strong>ID e natureza</strong></p>
@@ -331,8 +330,7 @@
 </td></tr></table></div>
 <p>Uma edição salva pelo Editor do site pode prevalecer sobre o arquivo distribuído no tema. Ao investigar diferença entre local e homologação, confira tanto os arquivos quanto as personalizações persistidas no banco. Para aceitar a entrega, abra o mesmo template nos dois ambientes e registre quem poderá modificá-lo depois.</p>
 <p><em>Fundamentação. PMI §§ 2.2 e 2.7 • WordPress Theme Handbook</em></p>
-<div class="gu-callout"></div>
-<p><em>Verificação de templates. No Editor do site, identifique o template da página e a origem da alteração. Confira a prévia e registre qual versão foi verificada.</em></p>
+<figure><img src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/template-wordpress.png" alt="Exemplo simulado do Editor do site e da prévia de um template de blocos." width="1200" height="460" loading="lazy"><figcaption>Verificação de templates. No Editor do site, identifique o template da página e a origem da alteração. Confira a prévia e registre qual versão foi verificada.</figcaption></figure>
 <h3 id="4-2-blocos-padroes-e-experiencia-do-editor">4.2 Blocos, padrões e experiência do editor</h3>
 <p>Comece pelo menor mecanismo que atende à tarefa editorial. Um padrão fornece uma composição inicial. Um padrão sincronizado atende a conteúdo reutilizado cuja atualização deve refletir nos locais vinculados. Um bloco próprio se justifica quando a equipe precisa de edição específica, campos, comportamento ou renderização que os blocos existentes não oferecem.</p>
 <p>Para um cartão de curso, peça ao editor que crie dois cartões e altere apenas o segundo. Se alterar o primeiro também, investigue se a escolha de sincronização atende ao requisito. Em seguida, mude uma cor global e confira se os cartões seguem o tema. A aprovação exige verificar a página publicada e a prévia no editor.</p>
@@ -465,8 +463,7 @@
 <p>No código de integração, usar as APIs de pedidos do WooCommerce favorece compatibilidade com o armazenamento de pedidos de alto desempenho (HPOS). Evite hipóteses fixas sobre pedidos residirem nas tabelas tradicionais de posts e metadados. Exija declaração de compatibilidade dos componentes e teste com a configuração efetivamente utilizada.</p>
 <p>Na implantação, defina como preservar pedidos recebidos depois do backup. Restaurar todo o banco para desfazer um ajuste de aparência pode apagar transações novas. Registre quem decide a interrupção das vendas e quem reconcilia os pedidos quando houver incidente.</p>
 <p><em>Fundamentação. PMI §§ 2.1, 2.4 e 2.7 • WooCommerce Developer Documentation, High Performance Order Storage</em></p>
-<div class="gu-callout"></div>
-<p><em>Exemplo didático. No WooCommerce em sandbox, vincule o identificador de um pedido fictício, o estado observado e a confirmação do pagamento ao caso de teste.</em></p>
+<figure><img src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/pedido-woocommerce.png" alt="Exemplo simulado de pedido WooCommerce em sandbox e sua evidência de pagamento." width="1200" height="460" loading="lazy"><figcaption>Exemplo didático. No WooCommerce em sandbox, vincule o identificador de um pedido fictício, o estado observado e a confirmação do pagamento ao caso de teste.</figcaption></figure>
 <h3 id="testes-por-nivel-regressao-e-aceite">Testes por nível, regressão e aceite</h3>
 <p>Selecione os níveis conforme o projeto. Uma função própria que normaliza um campo pode receber um teste unitário. A gravação pelo plugin e a leitura pelo tema pedem um teste de integração. O percurso do visitante no navegador pede teste de sistema. O aceite recupera a necessidade do briefing e identifica a pessoa apta a aprová-la.</p>
 <div class="tcc-table-wrap" tabindex="0" role="region" aria-label="Tabela 33"><table class="tcc-table"><tr><th scope="col"><p><strong>Tipo de verificação</strong></p>
@@ -560,8 +557,7 @@
 <p>Em uma instalação local ou em servidor de testes, é possível examinar a estrutura técnica, o conteúdo e as diretivas. Resultados de indexação, posição e tráfego exigem um site acessível e observação em outro contexto. Um noindex intencional em homologação deve ser registrado como condição esperada, sem mudar a política do ambiente para melhorar a pontuação do Lighthouse. Na entrega pública, confirme que as restrições de homologação foram revistas para as páginas destinadas à busca.</p>
 <p>O uso de um plugin de SEO depende da necessidade registrada. Verifique quem mantém as configurações e evite que componentes concorrentes emitam instruções contraditórias. Se houver migração, preserve a correspondência entre URLs anteriores e novas. A fiscalização desses itens integra o aceite da entrega.</p>
 <figure><img class="gu-img" src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/image15.png" alt="Figura 12. Verificação de SEO técnico antes da publicação WordPress. Fonte: elaboração própria." loading="lazy" decoding="async"><figcaption>Figura 12. Verificação de SEO técnico antes da publicação WordPress. Fonte: elaboração própria.</figcaption></figure>
-<div class="gu-callout"></div>
-<p><em>Verificação de SEO. Compare a opção de indexação em Configurações → Leitura com as diretivas no HTML. Confira também a URL canônica e a metadescrição da página pública.</em></p>
+<figure><img src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/seo-indexacao.png" alt="Exemplo simulado de comparação entre Configurações de leitura e metadados públicos." width="1200" height="460" loading="lazy"><figcaption>Verificação de SEO. Compare a opção de indexação em Configurações → Leitura com as diretivas no HTML. Confira também a URL canônica e a metadescrição da página pública.</figcaption></figure>
 <h2 id="publicacao">6. Implantação e ensaio de recuperação</h2>
 <p>Quem pode interromper a entrega e em que condição?</p>
 <p>Uma alteração nos endereços pode preservar a página inicial e quebrar links internos ou arquivos de mídia. Antes da migração, selecione os caminhos que serão comparados na origem e no destino. Se o site sair de uma instalação local para um servidor de testes, confira os mesmos caminhos nos dois ambientes.</p>
@@ -590,8 +586,7 @@
 </td><td><p>Registrar a decisão, revalidar as funções obrigatórias e observar logs.</p>
 </td></tr></table></div>
 <p><em>Fundamentação. PMI §§ 2.1 e 2.7 • WP-CLI, wp search-replace • WordPress Advanced Administration</em></p>
-<div class="gu-callout"></div>
-<p><em>Para projetos com mudança de endereço, registre o resultado de uma substituição de URLs em ambiente apropriado e confira a página no destino.</em></p>
+<figure><img src="https://raw.githubusercontent.com/GustavoQrz/tcc-gestao-projetos-wordpress/master/sites/site-do-guia/imagens/migracao-urls.png" alt="Exemplo simulado de ensaio de migração e conferência de links, mídia e redirecionamentos." width="1200" height="460" loading="lazy"><figcaption>Para projetos com mudança de endereço, registre o resultado de uma substituição de URLs em ambiente apropriado e confira a página no destino.</figcaption></figure>
 <h2 id="manutencao">7. Encerramento e manutenção</h2>
 <p>Quem conseguirá manter a entrega quando a equipe de projeto sair?</p>
 <p>A entrega exige que o responsável consiga executar a rotina editorial. Peça que altere um texto em rascunho, faça a prévia e explique como solicitar publicação. Registre o ponto em que precisou de ajuda. Essa observação informa se a documentação de transição é suficiente.</p>
