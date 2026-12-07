@@ -1,7 +1,18 @@
-# Site do guia
+# Site-guia WordPress
 
-[Endereço provisório da edição web](https://gustavoqrz.free.je)
+URL da instalação avaliada: https://gustavoqrz.free.je/.
 
-A edição web em WordPress foi desenvolvida para reunir os procedimentos do guia. O desenvolvimento da própria edição web é a demonstração de como as práticas podem ser aplicadas a um projeto WordPress. Para consultar sem navegar pelo site, abra a [edição em PDF](../../documentos/guia-gestao-projetos-wordpress.pdf).
+## Inventário da edição publicada
 
-O histórico da construção, os registros de execução e os relatórios de teste pertencem à documentação suplementar. Use as pastas de [execuções](../../execucoes/), [evidências](../../evidencias/) e [resultados](../../resultados/) para organizar os materiais correspondentes.
+- Tema Twenty Twenty-Five.
+- Página «Guia de gestão de projetos para WordPress» definida como página inicial em Configurações → Leitura.
+- Página única com bloco HTML, estilos delimitados à página, sete etapas e menu por âncoras. O cabeçalho e o rodapé da página estão no bloco do guia.
+- The SEO Framework configura a metadescrição e a URL canônica. WP Super Cache está configurado em modo simples. Limit Login Attempts Reloaded consta ativo. Consulte a matriz quanto ao que foi efetivamente verificado.
+
+## Reprodução
+
+1. Em uma instalação WordPress autorizada, crie uma página com as sete etapas e os materiais da [edição em documento](https://docs.google.com/document/d/1BArHGc-73FQ0wBNAtbvC8oHD3oIA4Bbqc8uCu6rcOj8/edit).
+2. Configure essa página como inicial e atribua título, metadescrição e URL canônica correspondentes ao ambiente.
+3. Confira os destinos do menu, a visibilidade de foco, a publicação e os metadados. Audite a URL pública com os dois perfis do Lighthouse.
+
+Consulte o [registro técnico](https://docs.google.com/document/d/1Nxw0y0wa3Sd6VTFnyK-qOKrM45JwTTUlgGeCctqUs5E/edit) e a [matriz](../../resultados/matriz-site-guia.md). Este inventário descreve a configuração observada. O conteúdo binário e o banco da hospedagem não compõem este pacote.
