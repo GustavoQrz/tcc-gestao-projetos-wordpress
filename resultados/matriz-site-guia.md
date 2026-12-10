@@ -20,7 +20,7 @@ Ambiente único: https://gustavoqrz.free.je/. Fechamento documental da edição 
 
 [LH-02 — PageSpeed Insights](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/kg0pg2p11dfdrrp3p36fho?form_factor=mobile)
 
-[LH-03 — Edição integral, perfil celular](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=mobile) · [Perfil computador](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=desktop)
+[LH-03 — Edição integral, perfil celular](../evidencias/lighthouse/LH-03-movel.pdf) · [Perfil computador](../evidencias/lighthouse/LH-03-computador.pdf)
 
 A consolidação é retrospectiva. O catálogo é exemplo didático. Migração e restauração não integram a demonstração.
 

@@ -16,7 +16,7 @@ Edição de referência: guia 0.15 e edição web integral publicada em 7 de dez
 | Registro das primeiras rodadas e roteiro de prompts | [Registro técnico no GitHub](evidencias/registro-desenvolvimento-site-guia.md) |
 | Publicação da primeira edição web | [Evidências da publicação](evidencias/publicacao-edicao-web.md) |
 | Revisão da página inicial | [Registro histórico de evidências](evidencias/revisao-pagina-inicial.md) |
-| Lighthouse da edição integral | [Relatório público](https://pagespeed.web.dev/analysis/https-gustavoqrz-free-je/9jci02cvc7lxun9qvt8wl1?form_factor=mobile) |
+| Lighthouse da edição integral | [Celular (PDF)](evidencias/lighthouse/LH-03-movel.pdf) · [Computador (PDF)](evidencias/lighthouse/LH-03-computador.pdf) |
 
 A avaliação corresponde à instalação online do site-guia. As capturas CAP-01 a CAP-05 documentam o painel, os componentes, a edição, a publicação e o teste pontual de teclado. O catálogo é um exemplo didático. Migração e restauração ficaram fora da demonstração. Os registros históricos documentam as rodadas anteriores.
 
